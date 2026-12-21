@@ -1,4 +1,4 @@
-# api-relay — 模型 API 聚合中转站（内嵌传话层工程降损）
+# payathon-2026 — 模型 API 聚合中转站（内嵌传话层工程降损 · HTTP-402 按量付费）
 
 > **一句话**：一个 OpenAI 兼容的多上游聚合网关，把「传话层工程降损」（P2 调用前预检 / P3 失败归因 / P8 损耗量化基线）
 > 从第一天就建在核心链路里，而不是事后插进去。
@@ -30,7 +30,7 @@
 ## 1. 一条命令跑起来
 
 ```bash
-cd api-relay
+cd payathon-2026
 
 bash demo.sh          # 或者： npm run demo
 ```
@@ -67,7 +67,7 @@ bash demo.sh          # 或者： npm run demo
 ## 2. 接第一个真实厂商（起步就走这条）
 
 ```bash
-cd api-relay
+cd payathon-2026
 
 node dist/cli.js vendors                          # 看有哪些内置厂商模板
 node dist/cli.js starter --vendor deepseek        # 生成 starter.yaml（单厂商单模型）
