@@ -643,3 +643,10 @@ POST /agent/v1/chat/completions
 2. 补 Anthropic / Gemini 原生适配（若有客户确实需要）。
 3. 客户端 SDK 薄封装：把 `retry_with_backoff` + `retryAfterMs` 变成一行 `autoRetry()`。
 4. 误拦率实测：用 Dify / LangChain / openai-python 做"注入 400"对照实验（研究 03 的最不确定项）。
+
+## 附：参赛记录
+
+- **赛事**：PAYATHON 2026 ｜**提交**：2026-11-09 起建仓，2026-12 提交｜**作品形态**：可运行源码 + GitHub Pages 展示站 + 真实 Vibe Pay 收款
+- **结果**：待公布（2026-12-25 记录）
+- **评委入口**：<https://lizehao521.github.io/payathon-2026/>（展示站 = mock 演示；真实收款 ¥0.99/次 走商家支付宝账户）
+- **代码血缘**：网关内核与 `api-relay` 同源，本仓在其上叠加 HTTP-402 按量付费层与展示站；两仓保持独立，**不合并**（Pages 与收款入口依赖本仓根路径）
